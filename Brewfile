@@ -88,6 +88,8 @@ brew "ffmpeg"
 brew "firebase-cli"
 # Library for FreeImage, a dependency-free graphics library
 brew "freeimage"
+# Scanner for secrets and sensitive data in code
+brew "ggshield"
 # GitHub command-line tool
 brew "gh"
 # Glorious Glasgow Haskell Compilation System
