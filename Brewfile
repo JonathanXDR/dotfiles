@@ -20,8 +20,6 @@ brew "awscli"
 brew "bash"
 # Programmable completion for Bash 4.2+
 brew "bash-completion@2"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # 7-Zip (high compression file archiver) implementation
@@ -30,6 +28,8 @@ brew "p7zip"
 brew "binwalk"
 # Portable Foreign Function Interface library
 brew "libffi"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Package manager for the web
 brew "bower"
 # Install RubyGems as Homebrew formulae
