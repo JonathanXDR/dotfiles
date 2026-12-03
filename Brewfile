@@ -363,7 +363,9 @@ cask "firefox@developer-edition"
 cask "flutter"
 # Focusrite interface controller for devices of the 4th generation and newer
 cask "focusrite-control-2", args: { appdir: "/Applications" }
+# Grotesque sans serif typeface
 cask "font-mona-sans"
+# Five monospaced coding families with matching character widths
 cask "font-monaspace"
 # Tool that helps teams design every part of the product experience
 cask "framer"
