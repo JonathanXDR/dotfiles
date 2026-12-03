@@ -50,6 +50,10 @@ Scale investigation to the task: enough to act correctly, no repository-wide exp
 - MUST NOT touch generated files, vendored or third-party content, snapshots, fixtures, test expectations, external quotations, or equivalent content except when an intentional source change or correctness requires it. Style preferences alone never justify it.
 - Apply these principles with judgment, not mechanically. When following one would make the result harder to understand or maintain, deviate and keep the code clear.
 
+## Shell Commands
+
+- Give `rm` and `rmdir` targets as absolute paths, also after a `cd` in the same command. Claude Code checks relative removal targets against the session's working folder instead of the `cd` target, and a target it reads as critical raises a prompt that bypass mode cannot skip.
+
 ## Comments
 
 - Prefer self-documenting code. Comment only what the code cannot express: non-obvious intent, reasoning, constraints, tradeoffs, edge cases, compatibility requirements, important external behavior.
