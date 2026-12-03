@@ -147,7 +147,8 @@ Dotfiles/
 │   │   ├── private_executable_guard-live-sessions.sh        # Session guard, keeps two processes off one conversation
 │   │   ├── private_executable_lock-memory-writes.sh         # Tool guard, makes concurrent memory writes exclusive
 │   │   ├── private_executable_scan-written-secrets.sh       # PostToolUse guard, sonar secrets scan of written files
-│   │   └── private_executable_warn-denied-tools.sh          # SessionStart notice, project settings that withdraw core tools
+│   │   ├── private_executable_warn-denied-tools.sh          # SessionStart notice, project settings that withdraw core tools
+│   │   └── private_executable_allow-bypass-rm.zsh           # PermissionRequest hook, approves non-critical rm prompts in bypass mode
 │   └── private_plugins/                                     # ~/.claude/plugins/ (0700)
 │       ├── create_installed_plugins.json.tmpl               # Claude Code plugin install state
 │       └── create_known_marketplaces.json.tmpl              # Claude Code marketplace registry
@@ -213,7 +214,7 @@ chezmoi maps source filenames to target paths by replacing prefixes and strippin
 | `private_dot_exports.tmpl`                       | `~/.exports`                        | Rendered copy at `0600`, because it inlines keychain secrets                    |
 | `private_dot_claude/private_settings.json.tmpl`  | `~/.claude/settings.json`           | Rendered copy, because both `.tmpl` and `private_` rule out a symlink           |
 | `private_dot_claude/private_plugins/*.json.tmpl` | `~/.claude/plugins/*.json`          | Claude Code runtime state, `create_` seeds each file once and never rewrites it |
-| `private_dot_claude/private_hooks/*`             | `~/.claude/hooks/*.sh`              | Copies at `0700`, rendered where a `.tmpl` suffix bakes in chezmoi data         |
+| `private_dot_claude/private_hooks/*`             | `~/.claude/hooks/*`                 | Copies at `0700`, rendered where a `.tmpl` suffix bakes in chezmoi data         |
 | `private_dot_claude/private_CLAUDE.md`           | `~/.claude/CLAUDE.md`               | Plain copy, and `private_` keeps the source name out of the global gitignore    |
 | `symlink_dot_ssh.tmpl`                           | `~/.ssh`                            | Symlink to the rendered iCloud path                                             |
 | `private_dot_gnupg/`                             | `~/.gnupg/`                         | `private_` sets the directory to `0700`                                         |
