@@ -1,6 +1,7 @@
 tap "buo/cask-upgrade", trusted: true
 tap "coursier/formulas", trusted: true
 tap "domt4/autoupdate", trusted: true
+tap "en3sis/tap", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "infisical/get-cli", trusted: true
 tap "mongodb/brew", trusted: true
