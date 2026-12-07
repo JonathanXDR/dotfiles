@@ -334,10 +334,6 @@ path = "skills/create-verification-skill"
 repo = "warpdotdev/common-skills"
 path = ".agents/skills/cross-critique"
 
-[agent_skills.cso]
-repo = "garrytan/gstack"
-path = "cso"
-
 [agent_skills.database-migrations]
 repo = "affaan-m/ECC"
 path = "skills/database-migrations"
