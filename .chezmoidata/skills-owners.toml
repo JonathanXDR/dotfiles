@@ -39,10 +39,6 @@ path = "skills/antfu-simplify"
 repo = "mattpocock/skills"
 path = "skills/engineering/ask-matt"
 
-[agent_skills.brand-lab]
-repo = "harlan-zw/harlan-agent-kit"
-path = "harlan-agent-kit/skills/brand-lab"
-
 [agent_skills.browser]
 repo = "harlan-zw/harlan-agent-kit"
 path = "harlan-agent-kit/skills/browser"
@@ -181,6 +177,10 @@ path = "harlan-agent-kit/skills/improve-ts-pkg-architecture"
 [agent_skills.issue-triage]
 repo = "harlan-zw/harlan-agent-kit"
 path = "harlan-agent-kit/skills/issue-triage"
+
+[agent_skills.lab]
+repo = "harlan-zw/harlan-agent-kit"
+path = "harlan-agent-kit/skills/lab"
 
 [agent_skills.loop-me]
 repo = "mattpocock/skills"
