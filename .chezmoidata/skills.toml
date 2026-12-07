@@ -547,11 +547,11 @@ repo = "usestrix/strix"
 path = "skills/fix-security-vulnerabilities-with-strix"
 
 [agent_skills.fixing-metadata]
-repo = "ibelick/ui-skills"
+repo = "ibelick/skills"
 path = "skills/fixing-metadata"
 
 [agent_skills.fixing-motion-performance]
-repo = "ibelick/ui-skills"
+repo = "ibelick/skills"
 path = "skills/fixing-motion-performance"
 
 [agent_skills.freeze]
