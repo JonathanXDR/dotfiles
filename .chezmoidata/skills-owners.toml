@@ -31,9 +31,17 @@ path = "skills/antfu-issue-triage"
 repo = "antfu/skills"
 path = "skills/antfu-query"
 
+[agent_skills.antfu-review]
+repo = "antfu/skills"
+path = "skills/antfu-review"
+
 [agent_skills.antfu-simplify]
 repo = "antfu/skills"
 path = "skills/antfu-simplify"
+
+[agent_skills.antfu-upgrade-deps]
+repo = "antfu/skills"
+path = "skills/antfu-upgrade-deps"
 
 [agent_skills.ask-matt]
 repo = "mattpocock/skills"
@@ -210,6 +218,10 @@ path = "harlan-agent-kit/skills/nuxt-4-minors-migration"
 repo = "harlan-zw/nuxt-ai-ready"
 path = "skills/nuxt-ai-ready"
 
+[agent_skills.nuxt-explicit-imports]
+repo = "antfu/nuxt-explicit-imports"
+path = "skills/nuxt-explicit-imports"
+
 [agent_skills.nuxt-frontend-design]
 repo = "harlan-zw/harlan-agent-kit"
 path = "harlan-agent-kit/skills/nuxt-frontend-design"
@@ -250,9 +262,17 @@ path = "skills/nuxt-skew-protection"
 repo = "harlan-zw/nuxt-seo"
 path = "packages/nuxt-seo/skills/nuxtjs-seo"
 
+[agent_skills.overserve]
+repo = "harlan-zw/harlan-agent-kit"
+path = "harlan-agent-kit/skills/overserve"
+
 [agent_skills.perf-review]
 repo = "harlan-zw/harlan-agent-kit"
 path = "harlan-agent-kit/skills/perf-review"
+
+[agent_skills.perfect-docs]
+repo = "mattpocock/skills"
+path = "skills/in-progress/perfect-docs"
 
 [agent_skills.pinia]
 repo = "antfu/skills"
