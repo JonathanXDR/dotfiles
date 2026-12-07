@@ -224,7 +224,8 @@
     "swift-lsp@claude-plugins-official": true,
     "typescript-lsp@claude-plugins-official": true,
     "vercel@claude-plugins-official": true,
-    "watch@claude-video": true
+    "watch@claude-video": true,
+    "delta@zed-industries": true
   },
   "extraKnownMarketplaces": {
     "claude-video": {
@@ -237,6 +238,12 @@
       "source": {
         "source": "directory",
         "path": "{{ .chezmoi.homeDir }}/.claude/plugins/marketplaces/gitkraken"
+      }
+    },
+    "zed-industries": {
+      "source": {
+        "source": "github",
+        "repo": "zed-industries/delta-claude"
       }
     }
   },
